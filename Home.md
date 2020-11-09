@@ -3,7 +3,7 @@ Welcome to the Artsy wiki!
 # artsy design documents 
 
 * [MVP List](https://github.com/tnizam/Artsy/wiki/MVP-List)
-* SCHEMA
+* [Schema](https://github.com/tnizam/Anisy/wiki/Schema)
 * SAMPLE STATE
 * FRONTEND ROUTES AND COMPONENTS
 * BACKEND ROUTES
