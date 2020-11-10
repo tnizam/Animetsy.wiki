@@ -4,7 +4,7 @@ Welcome to the Artsy wiki!
 
 * [MVP List](https://github.com/tnizam/Artsy/wiki/MVP-List)
 * [Schema](https://github.com/tnizam/Anisy/wiki/Schema)
-* SAMPLE STATE
+* [Sample State](https://github.com/tnizam/Anisy/wiki/Sample-State)
 * FRONTEND ROUTES AND COMPONENTS
 * BACKEND ROUTES
 
