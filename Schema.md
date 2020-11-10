@@ -24,7 +24,8 @@ update_at|datetime|not null
 id|integer|primary key
 comment|string|not null
 rating|integer|not null
-author_id|string|not null, indexed, unique
+author_id|integer|not null, indexed, unique
+product_id|integer|not null, indexed, unique
 create_at|datetime|not null
 update_at|datetime|not null
 
@@ -44,7 +45,7 @@ update_at|datetime|not null
 
 * seller_id references to `users`
 
-##Product
+##Cart
 |Column Name|Data Type|Details
 ------------|---------|--------
 id|integer|primary key
