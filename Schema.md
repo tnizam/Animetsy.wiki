@@ -40,7 +40,7 @@ product_name|string|not null
 description|string|not null
 price|integer|not null
 image_url|string| not null
-seller_id|string|not null, indexed, unique
+seller_id|integer|not null, indexed, unique
 create_at|datetime|not null
 update_at|datetime|not null
 
