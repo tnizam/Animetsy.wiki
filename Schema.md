@@ -1,7 +1,7 @@
 
 # Postgres Database Schema 
 
-## `Users`
+## Users
 
 |Column Name|Data Type|Details
 ------------|---------|--------
@@ -17,7 +17,7 @@ update_at|datetime|not null
 * index on email, unique: true
 * index on session_token, unique: true
 
-##Comments/Reviews
+## Comments/Reviews
 
 |Column Name|Data Type|Details
 ------------|---------|--------
@@ -31,27 +31,29 @@ update_at|datetime|not null
 
 * author_id references to `users`
 
-##Product
+## Product
 
 |Column Name|Data Type|Details
 ------------|---------|--------
 id|integer|primary key
+product_name|string|not null
 description|string|not null
 price|integer|not null
-quantity|integer| not null
+image_url|string| not null
 seller_id|string|not null, indexed, unique
 create_at|datetime|not null
 update_at|datetime|not null
 
 * seller_id references to `users`
 
-##Cart
+## Cart
 |Column Name|Data Type|Details
 ------------|---------|--------
 id|integer|primary key
-product_id|string|not null, indexed, unique
-buyer_id|string|not null, indexed, unique
+product_id|integer|not null, indexed, unique
+buyer_id|integer|not null, indexed, unique
 total_cost|integer|not null
+quantity|integer| not null
 create_at|datetime|not null
 update_at|datetime|not null
 
