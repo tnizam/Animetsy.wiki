@@ -1,0 +1,14 @@
+* /
+   * splash
+* /signin
+   * SessionForm
+* /signup
+   * SessionForm
+* /products
+   * productsIndex
+* /products/productId
+   * productComponent
+* /cart/userId
+   * CartIndex
+* /product/comments
+   * CommentsShow
