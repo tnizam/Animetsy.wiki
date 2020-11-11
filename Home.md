@@ -6,5 +6,5 @@ Welcome to the Artsy wiki!
 * [Schema](https://github.com/tnizam/Anisy/wiki/Schema)
 * [Sample State](https://github.com/tnizam/Anisy/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/tnizam/Anisy/wiki/Frontend-Routes-and-Components)
-* BACKEND ROUTES
+* [Backend Routes](https://github.com/tnizam/Anisy/wiki/Backend-Routes)
 
