@@ -8,7 +8,7 @@
 ### 2. Hosting on Heroku (11/17/2020)
 
 ### 3. Product Listings (11/19/2020, 2 days)
-* Multiple clickable list on one, to go to the main listing page.
+* Multiple clickable listing that will link to the main page of that product that was clicked on.
 * User can add item to cart, leave comments.
 * quantity count.
 
