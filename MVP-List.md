@@ -15,7 +15,6 @@
 ### 4. Shopping Cart (11/21/2020, 2 days)
 * Show the items in the cart.
 * Change quantity of the items in the cart.
-* Be able to delete items in cart.
 * Be able to delete items in the cart.
 * Be able to checkout items in the cart.
 
