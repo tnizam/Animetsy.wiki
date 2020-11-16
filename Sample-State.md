@@ -5,17 +5,17 @@
         users: {
             1: {
                 id: 1,
-                username: "jasmine_lok",
+                firstName: "jasmine",
                 email: "jasmine123@gmail.com"
             },
             2: {
                 id: 2,
-                username: "tony_chen",
+                firstName: "tony",
                 email: "tchen@yahoo.com"
             }, 
             33: {
                 id: 33,
-                username: "miumiu",
+                firstName: "miumiu",
                 email: "miu_lin@aol.com"
             }
         },
@@ -25,54 +25,72 @@
                 id: 3,
                 comment: "this pokeball is so well made!",
                 rating: 5,
-                author_id: 1,
-                product_id: 5
+                authorId: 1,
+                productId: 5
             },
             4: {
                 id: 4,
                 comment: "this keychain was very poorly made",
                 rating: 1,
-                author_id: 2,
-                product_id: 6
+                authorId: 2,
+                productId: 6
             }
         },
 
         product: {
             5: {
                 id: 5,
-                product_name: "eevee pokeball",
+                productName: "eevee pokeball",
                 description: "pokeball styled terrarium",
                 price: $50,
-                image_url: "poke.com/eevee",
-                seller_id: 33
+                sellerId: 33
             },
             6: {
                 id: 6,
-                product_name: "yuri on ice keychain",
+                productName: "yuri on ice keychain",
                 description: "well made yuri on ice keychain",
                 price: $5,
-                image_url: "yurionice.com/45345",
-                seller_id: 1            
+                sellerId 1            
             }
         },
 
         cart: {
             7: {
                 id: 7,
-                product_id: 5,
-                buyer_id: 1,
-                total_cost: 50,
+                buyerId: 1,
+                productIds: [5]
+                totalCost: 50,
                 quantity: 1
             },
             8: {
                 id: 8,
-                product_id: 6,
-                buyer_id: 2,
+                buyerId: 2,
+                productIds: [6]
                 quantity: 100,
-                total_cost: 500
+                totalCost: 500
             }
-
-        }
+        },
+        productCart: {
+            9: {
+                id: 9,
+                cartId: 8,
+                productId: 6
+            },
+            10: {
+                id: 10,
+                cartId: 7,
+                productId: 5
+            } 
+        },
+    },
+    ui: {
+      loading: true/false
+    },
+    errors: {
+      login: ["Incorrect username/password"],
+    },
+    session: {
+      current_user: 2
     }
 }
 
