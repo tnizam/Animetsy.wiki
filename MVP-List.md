@@ -18,9 +18,9 @@
 * Be able to delete items in the cart.
 * Be able to checkout items in the cart.
 
-### 5. Comments / Reviews (11/23/2020, 2 days)
-* Users will be able to leave comments and a rating for each item.
-* Can view previous comments of those items.
+### 5. Reviews (11/23/2020, 2 days)
+* Users will be able to leave reviews and a rating for each item.
+* Can view previous reviews of those items.
 
 ### 6. Search (11/25/2020, 2 days)
 * Can look up items based on name of the item.
