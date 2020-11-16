@@ -24,3 +24,5 @@
 
 ### 6. Search (11/25/2020, 2 days)
 * Can look up items based on name of the item.
+
+### 7. Production ReadMe (11/28/2020, 1 day)
