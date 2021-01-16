@@ -16,7 +16,6 @@
 * Show the items in the cart.
 * Change quantity of the items in the cart.
 * Be able to delete items in the cart.
-* Be able to checkout items in the cart.
 
 ### 5. Reviews (11/23/2020, 2 days)
 * Users will be able to leave reviews and a rating for each item.
