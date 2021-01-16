@@ -26,8 +26,7 @@ GET / StaticPagesController#root
 ## comments/review
 * GET /api/products/productId/review - return reviews on product page
 * POST /api/products/review - post review on product page
-* PATCH /api/products/productId/review - update reviews on product page owned by that users
-* DELETE /api/products/productId/review - delete reviews on product page owned by that users
+
 
 
 
