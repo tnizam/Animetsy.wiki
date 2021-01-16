@@ -20,6 +20,7 @@ GET / StaticPagesController#root
 
 ## carts
 * GET /api/cart/:id - individual users cart
+* POST /api/cart
 * PATCH /api/cart/:id - update items in users cart
 * DELETE /api/cart/:id - delete items in users cart
 
